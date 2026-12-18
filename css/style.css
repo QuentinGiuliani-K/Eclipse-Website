@@ -1,0 +1,3221 @@
+/* =========================================
+   ECLIPSE - NIGHT DRIVER
+   SHARED WEBSITE STYLESHEET
+   ========================================= */
+
+
+/* =========================================
+   GOOGLE FONTS
+   ========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap');
+
+
+/* =========================================
+   1. GENERAL WEBSITE STYLING
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #090611;
+    color: #f4efff;
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 25px;
+    flex: 1;
+}
+
+/* =========================================
+   HOME PAGE BACKGROUND IMAGE
+   ========================================= */
+
+.home-page {
+    background-color: #090611;
+
+    background-image:
+        linear-gradient(
+            rgba(9, 6, 17, 0.65),
+            rgba(9, 6, 17, 0.65)
+        ),
+        url("../images/home-background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* =========================================
+   ALBUM PAGE BACKGROUND IMAGE
+   ========================================= */
+
+.album-page {
+    background-color: #090611;
+
+    background-image:
+        linear-gradient(
+            rgba(9, 6, 17, 0.65),
+            rgba(9, 6, 17, 0.65)
+        ),
+        url("../images/album-background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* =========================================
+   MERCH PAGE BACKGROUND IMAGE
+   ========================================= */
+
+.merch-page {
+    background-color: #090611;
+
+    background-image:
+        linear-gradient(
+            rgba(9, 6, 17, 0.75),
+            rgba(9, 6, 17, 0.75)
+        ),
+        url("../images/merch-background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+h1, h2, h3, h4 {
+    font-family: "Orbitron", Arial, sans-serif;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+h1 {
+    color: #ff2daa;
+    font-size: 48px;
+    font-weight: 900;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 0 0 15px #ff2daa;
+}
+
+h2 {
+    color: #00e5ff;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h3 {
+    color: #ff2daa;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: #00e5ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #ff2daa;
+}
+
+a:active {
+    color: white;
+}
+
+a:focus,
+button:focus {
+    outline: 2px solid #00e5ff;
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   2. HEADER AND NAVIGATION
+   ========================================= */
+
+.site-header {
+    background-color: #120b20;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)
+        ),
+        url("../images/header.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-bottom: 3px solid #ff2daa;
+    box-shadow: 0 0 20px #ff2daa;
+
+    padding: 25px 30px;
+}
+
+
+/* =========================================
+   MAIN NAVIGATION GRID
+   ========================================= */
+
+.main-navigation {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        auto
+        minmax(0, 1fr);
+
+    align-items: center;
+    gap: 40px;
+
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   NAVIGATION BUTTONS
+   ========================================= */
+
+.main-navigation .nav-button {
+    display: block;
+
+    background-color: #090611;
+    color: #00e5ff;
+
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    text-align: center;
+    text-decoration: none;
+    letter-spacing: 2px;
+
+    padding: 15px 25px;
+
+    border: 2px solid #ff2daa;
+    border-radius: 5px;
+
+    transition: 0.3s;
+}
+
+
+/* Navigation Hover State */
+
+.main-navigation .nav-button:hover {
+    background-color: #ff2daa;
+    color: #090611;
+
+    box-shadow: 0 0 15px #ff2daa;
+
+    transform: scale(1.05);
+}
+
+
+/* Navigation Active State */
+
+.main-navigation .nav-button:active {
+    background-color: #00e5ff;
+    color: #090611;
+
+    border-color: #00e5ff;
+
+    transform: scale(0.97);
+}
+
+
+/* Keyboard Focus State */
+
+.main-navigation a:focus {
+    outline: 2px solid #00e5ff;
+    outline-offset: 5px;
+}
+
+
+/* =========================================
+   CENTER LOGO AND HOME BUTTON
+   ========================================= */
+
+.navigation-center {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+/* Eclipse Logo Link */
+
+.main-navigation .logo-link {
+    display: block;
+
+    background-color: transparent;
+    border: none;
+    padding: 0;
+
+    text-decoration: none;
+}
+
+
+/* Eclipse Logo Image */
+
+.logo-link img {
+    display: block;
+
+    width: 130px;
+    height: auto;
+
+    margin: 0 auto;
+
+    transition: 0.3s;
+}
+
+
+/* Eclipse Logo Hover Effect */
+
+.logo-link:hover img {
+    transform: scale(1.1);
+
+    filter: drop-shadow(0 0 8px #ffffff);
+}
+
+
+/* Eclipse Logo Active Effect */
+
+.logo-link:active img {
+    transform: scale(0.95);
+}
+
+
+/* =========================================
+   HOME NAVIGATION BUTTON
+   ========================================= */
+
+.main-navigation .home-link {
+    width: 130px;
+
+    font-size: 13px;
+    letter-spacing: 2px;
+
+    padding: 8px 15px;
+}
+
+
+/* Home Button Hover */
+
+.main-navigation .home-link:hover {
+    background-color: #ff2daa;
+    color: #090611;
+
+    box-shadow: 0 0 15px #ff2daa;
+}
+
+
+/* Home Button Active */
+
+.main-navigation .home-link:active {
+    background-color: #00e5ff;
+    color: #090611;
+}
+
+/* =========================================
+   RESPONSIVE HEADER AND NAVIGATION
+   ========================================= */
+
+
+/* Tablets */
+
+@media screen and (max-width: 800px) {
+
+    .site-header {
+        padding: 20px 15px;
+    }
+
+    .main-navigation {
+        grid-template-columns:
+            minmax(0, 1fr)
+            auto
+            minmax(0, 1fr);
+
+        gap: 15px;
+    }
+
+    .main-navigation .nav-button {
+        font-size: 14px;
+        padding: 12px 15px;
+        letter-spacing: 1px;
+    }
+
+    .logo-link img {
+        width: 100px;
+    }
+
+    .main-navigation .home-link {
+        width: 100px;
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+}
+
+
+/* Mobile Phones */
+
+@media screen and (max-width: 500px) {
+
+    .site-header {
+        padding: 20px;
+    }
+
+    .main-navigation {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .navigation-center {
+        grid-row: 1;
+        gap: 10px;
+    }
+
+    .logo-link img {
+        width: 110px;
+    }
+
+    .main-navigation .nav-button {
+        font-size: 14px;
+        padding: 12px;
+        letter-spacing: 1px;
+    }
+
+    .main-navigation .home-link {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .main-navigation .album-link,
+    .main-navigation .merch-link {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+}
+
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .main-navigation .nav-button,
+    .main-navigation .nav-button:hover,
+    .main-navigation .nav-button:active,
+    .logo-link img,
+    .logo-link:hover img,
+    .logo-link:active img {
+        transition: none;
+        transform: none;
+    }
+
+}
+
+/* =========================================
+   3. HOME PAGE - ALBUM INTRODUCTION
+   ========================================= */
+
+.home-hero {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.home-hero h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.home-hero h2 {
+    font-size: 25px;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+/* Main Night Driver Poster Link */
+
+.home-hero > .poster-link {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    margin: 30px auto;
+}
+
+/* Main Night Driver Poster Image */
+
+.home-hero > .poster-link img {
+    display: block;
+    width: 100%;
+    border: 3px solid #ff2daa;
+    box-shadow: 0 0 25px #ff2daa;
+    transition: 0.3s;
+}
+
+.home-hero > .poster-link:hover img {
+    border-color: #00e5ff;
+    box-shadow: 0 0 30px #00e5ff;
+    transform: scale(1.02);
+}
+
+.home-hero > .poster-link:active img {
+    transform: scale(0.98);
+}
+
+
+/* =========================================
+   4. HOME PAGE - STREAMING PLATFORM LOGOS
+   ========================================= */
+
+.home-hero > .streaming-link {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    vertical-align: middle;
+    margin: 10px;
+    padding: 8px;
+    background-color: #120b20;
+    border: 2px solid #ff2daa;
+    border-radius: 50%;
+}
+
+.home-hero > .streaming-link img {
+    display: block;
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.home-hero > .streaming-link:hover {
+    border-color: #00e5ff;
+    box-shadow: 0 0 20px #00e5ff;
+    transform: scale(1.15);
+}
+
+.home-hero > .streaming-link:active {
+    transform: scale(0.95);
+}
+
+
+/* =========================================
+   5. HOME PAGE - BAND INFORMATION GRID
+   ========================================= */
+
+.band-information {
+    padding: 20px 0;
+}
+
+.information-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Individual Band Information Boxes */
+
+.info-card {
+    background-color: #1c122b;
+    border: 2px solid #ff2daa;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 0 12px #502052;
+}
+
+.info-card h3 {
+    text-align: center;
+    margin-top: 0;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ff2daa;
+}
+
+.info-card p {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.info-card ul {
+    padding-left: 20px;
+}
+
+.info-card li {
+    margin-bottom: 12px;
+}
+
+.info-card li::marker {
+    color: #00e5ff;
+}
+
+/* =========================================
+   HOME PAGE - NEW SECTION CONTAINERS
+   ========================================= */
+
+.home-page .home-panel {
+    background-color: #120b20;
+    border: 2px solid #ff2daa;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #502052;
+
+    padding: 30px;
+    margin: 50px 0;
+
+    text-align: center;
+}
+
+.home-page .home-panel h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.home-page .home-section-intro {
+    max-width: 800px;
+    margin: 0 auto 30px;
+    font-size: 20px;
+}
+
+.home-page .home-demo-note {
+    color: #c4b4d6;
+    font-size: 16px;
+}
+
+/* =========================================
+   HOME PAGE - MEET THE BAND
+   ========================================= */
+
+.home-page .band-member-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.home-page .band-member-card {
+    background-color: #1c122b;
+    border: 2px solid #ff2daa;
+    border-radius: 8px;
+
+    padding: 20px;
+    min-width: 0;
+
+    overflow-wrap: break-word;
+    transition: 0.3s;
+}
+
+.home-page .band-member-card:hover {
+    border-color: #00e5ff;
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+
+/* Band Member Portraits */
+
+.home-page .band-member-card img {
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 3 / 4;
+
+    object-fit: cover;
+    object-position: center;
+
+    background-color: #090611;
+    border: 1px solid #ff2daa;
+    border-radius: 5px;
+}
+
+
+/* Band Member Names */
+
+.home-page .band-member-card h3 {
+    color: #ff2daa;
+    font-family: "Orbitron", Arial, sans-serif;
+
+    font-size: 20px;
+    margin: 20px 0 10px;
+}
+
+
+/* Band Member Roles */
+
+.home-page .band-member-card .member-role {
+    color: #00e5ff;
+    font-size: 18px;
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+
+/* Band Member Biography */
+
+.home-page .band-member-card p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   HOME PAGE - UPCOMING CONCERT
+   ========================================= */
+
+.home-page .home-concert {
+    text-align: center;
+}
+
+
+/* Concert Promotional Banner */
+
+.home-page .home-concert-banner {
+    display: block;
+
+    width: 100%;
+    max-width: 1100px;
+    height: auto;
+
+    margin: 25px auto;
+
+    border: 3px solid #ff2daa;
+    border-radius: 6px;
+
+    box-shadow: 0 0 20px #ff2daa;
+}
+
+
+/* Concert Title */
+
+.home-page .home-concert h3 {
+    color: #ff2daa;
+    font-family: "Orbitron", Arial, sans-serif;
+
+    font-size: 30px;
+    text-transform: uppercase;
+
+    text-shadow: 0 0 10px #ff2daa;
+
+    margin: 25px 0 10px;
+}
+
+
+/* Concert Information */
+
+.home-page .home-concert p {
+    max-width: 850px;
+    margin: 10px auto;
+}
+
+
+/* Tour Name */
+
+.home-page .home-concert .home-tour-name {
+    color: #00e5ff;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+
+/* Starting Ticket Price */
+
+.home-page .home-concert .home-highlight {
+    color: #00e5ff;
+    font-size: 25px;
+    font-weight: 700;
+
+    margin: 20px auto;
+}
+
+/* =========================================
+   HOME PAGE - FEATURED MERCHANDISE
+   ========================================= */
+
+.home-page .home-featured-merch .product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* Home Page Product Cards Only */
+
+.home-page .home-featured-merch .product-grid > .product-card {
+    grid-column: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: #1c122b;
+    border: 2px solid #ff2daa;
+    border-radius: 8px;
+
+    min-width: 0;
+    padding: 25px;
+
+    text-align: center;
+}
+
+
+/* Featured Product Images */
+
+.home-page .home-featured-merch .product-card img {
+    display: block;
+
+    width: 100%;
+    max-width: 300px;
+    height: 280px;
+
+    object-fit: contain;
+
+    background-color: #090611;
+    border-radius: 5px;
+}
+
+
+/* Featured Product Titles */
+
+.home-page .home-featured-merch .product-card h3 {
+    color: #ff2daa;
+    font-size: 20px;
+}
+
+
+/* Featured Product Prices */
+
+.home-page .home-featured-merch .product-card p:last-of-type {
+    color: #00e5ff;
+    font-size: 24px;
+    font-weight: 700;
+
+    margin-top: auto;
+}
+
+
+/* Shop All Merchandise Button */
+
+.home-page .home-featured-merch > .home-action {
+    margin-top: 35px;
+}
+
+/* =========================================
+   HOME PAGE - ACTION BUTTONS
+   ========================================= */
+
+.home-page .home-action {
+    display: inline-block;
+
+    max-width: 100%;
+    padding: 15px 25px;
+    margin-top: 20px;
+
+    background-color: #ff2daa;
+    color: #090611;
+
+    border: 2px solid #ff2daa;
+    border-radius: 5px;
+
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    overflow-wrap: break-word;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+/* Button Hover */
+
+.home-page .home-action:hover {
+    background-color: #00e5ff;
+    border-color: #00e5ff;
+    color: #090611;
+
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+
+/* Button Active */
+
+.home-page .home-action:active {
+    background-color: white;
+    border-color: white;
+    color: #090611;
+
+    transform: scale(0.97);
+}
+
+
+/* Button Keyboard Focus */
+
+.home-page .home-action:focus {
+    outline: 2px solid #00e5ff;
+    outline-offset: 4px;
+}
+
+
+/* Disabled Button */
+
+.home-page .home-action:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
+
+/* =========================================
+   HOME PAGE - NEWSLETTER
+   ========================================= */
+
+.home-page .home-newsletter {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.home-page .home-newsletter form {
+    max-width: 750px;
+    margin: 25px auto 0;
+}
+
+
+/* Newsletter Label */
+
+.home-page .home-newsletter label {
+    display: block;
+
+    font-size: 19px;
+    font-weight: 600;
+
+    text-align: left;
+
+    margin-bottom: 10px;
+}
+
+
+/* Email and Subscribe Layout */
+
+.home-page .newsletter-controls {
+    display: flex;
+    align-items: stretch;
+
+    gap: 15px;
+}
+
+
+/* Newsletter Email Input */
+
+.home-page .newsletter-controls input {
+    flex: 1;
+
+    width: 100%;
+    min-width: 0;
+
+    background-color: #090611;
+    color: #f4efff;
+
+    border: 1px solid #00e5ff;
+    border-radius: 5px;
+
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 18px;
+
+    padding: 15px;
+}
+
+
+/* Input Hover and Focus */
+
+.home-page .newsletter-controls input:hover {
+    border-color: #ff2daa;
+}
+
+.home-page .newsletter-controls input:focus {
+    outline: 2px solid #00e5ff;
+    outline-offset: 3px;
+}
+
+
+/* Newsletter Placeholder */
+
+.home-page .newsletter-controls input::placeholder {
+    color: #c4b4d6;
+}
+
+
+/* Subscribe Button */
+
+.home-page .newsletter-controls .home-action {
+    margin: 0;
+}
+
+
+/* Subscription Confirmation */
+
+.home-page #newsletter-message {
+    color: #00e5ff;
+    font-size: 20px;
+    font-weight: 700;
+
+    text-align: center;
+}
+
+/* =========================================
+   HOME PAGE - NEW RESPONSIVE STYLING
+   ========================================= */
+
+
+/* TABLETS */
+
+@media screen and (max-width: 900px) {
+
+    .home-page .home-panel {
+        padding: 20px;
+    }
+
+    .home-page .band-member-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .home-page .home-featured-merch .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .home-page .home-featured-merch .product-grid > .product-card:last-child {
+        grid-column: 1 / -1;
+        width: 100%;
+        max-width: 400px;
+        justify-self: center;
+    }
+
+}
+
+
+/* MOBILE PHONES */
+
+@media screen and (max-width: 500px) {
+
+    .home-page .home-panel {
+        padding: 15px;
+        margin-top: 35px;
+        margin-bottom: 35px;
+    }
+
+    .home-page .band-member-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .home-page .band-member-card img {
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .home-page .home-featured-merch .product-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .home-page .home-featured-merch .product-grid > .product-card:last-child {
+        grid-column: auto;
+        max-width: none;
+    }
+
+    .home-page .home-concert h3 {
+        font-size: 23px;
+    }
+
+    .home-page .home-concert .home-highlight {
+        font-size: 21px;
+    }
+
+    .home-page .newsletter-controls {
+        flex-direction: column;
+    }
+
+    .home-page .newsletter-controls .home-action {
+        width: 100%;
+    }
+
+    .home-page .home-action {
+        font-size: 13px;
+        padding: 12px 15px;
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .home-page .home-action,
+    .home-page .band-member-card {
+        transition: none;
+    }
+
+    .home-page .home-action:active {
+        transform: none;
+    }
+
+}
+
+/* =========================================
+   6. ALBUM PAGE - ALBUM INTRODUCTION
+   ========================================= */
+
+.album-hero {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.album-hero h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.album-hero h2 {
+    margin-top: 0;
+    font-size: 25px;
+}
+
+.album-hero img {
+    display: block;
+    width: 450px;
+    margin: 30px auto;
+    border: 3px solid #ff2daa;
+    box-shadow: 0 0 25px #ff2daa;
+}
+
+.album-hero p {
+    max-width: 750px;
+    margin: 25px auto;
+    font-size: 18px;
+}
+
+
+/* =========================================
+   7. ALBUM PAGE - ADDITIONAL ARTWORK
+   ========================================= */
+
+.album-artwork {
+    text-align: center;
+    padding: 20px;
+}
+
+.album-artwork img {
+    display: block;
+    width: 450px;
+    margin: 30px auto;
+    border: 3px solid #00e5ff;
+    box-shadow: 0 0 20px #00e5ff;
+}
+
+
+/* =========================================
+   8. ALBUM PAGE - INFORMATION GRID
+   ========================================= */
+
+.album-information {
+    padding: 20px 0;
+}
+
+.album-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Individual Album Information Boxes */
+
+.album-info-card {
+    background-color: #1c122b;
+    border: 2px solid #ff2daa;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 0 12px #502052;
+}
+
+.album-info-card h3 {
+    text-align: center;
+    margin-top: 0;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ff2daa;
+}
+
+.album-info-card p {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   9. ALBUM PAGE - NIGHT DRIVER TRACKLIST
+   ========================================= */
+
+.album-info-card ol {
+    padding-left: 30px;
+}
+
+.album-info-card li {
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    padding: 10px 5px;
+    border-bottom: 1px solid #493451;
+}
+
+.album-info-card li::marker {
+    color: #00e5ff;
+    font-weight: bold;
+}
+
+.album-info-card li:last-child {
+    border-bottom: none;
+}
+
+
+/* =========================================
+   10. ALBUM PAGE - STREAMING PLATFORMS
+   ========================================= */
+
+.album-listening {
+    background-color: #120b20;
+    border: 2px solid #00e5ff;
+    border-radius: 10px;
+    text-align: center;
+    padding: 30px;
+    box-shadow: 0 0 15px #502052;
+}
+
+.album-listening h2 {
+    margin-top: 0;
+}
+
+.album-listening p {
+    margin-bottom: 25px;
+}
+
+.album-listening a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    vertical-align: middle;
+    background-color: #090611;
+    border: 2px solid #ff2daa;
+    border-radius: 50%;
+    padding: 8px;
+    margin: 10px;
+}
+
+.album-listening a img {
+    display: block;
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.album-listening a:hover {
+    border-color: #00e5ff;
+    box-shadow: 0 0 20px #00e5ff;
+    transform: scale(1.15);
+}
+
+.album-listening a:active {
+    transform: scale(0.95);
+}
+
+/* =========================================
+   ALBUM PAGE - NIGHT DRIVER LIVE CONCERT
+   ========================================= */
+
+.concert-section {
+    background-color: #120b20;
+    border: 2px solid #ff2daa;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #502052;
+
+    padding: 35px;
+    margin: 60px auto;
+
+    text-align: center;
+}
+
+.concert-section h2 {
+    color: #ff2daa;
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 42px;
+    font-weight: 900;
+
+    text-shadow: 0 0 15px #ff2daa;
+
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.concert-section h3 {
+    font-family: "Orbitron", Arial, sans-serif;
+    color: #00e5ff;
+    font-size: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.concert-section .concert-subtitle {
+    color: #00e5ff;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+
+/* Concert Promotional Banner */
+
+.concert-banner {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    height: auto;
+
+    margin: 25px auto;
+
+    border: 2px solid #ff2daa;
+    border-radius: 6px;
+    box-shadow: 0 0 20px #ff2daa;
+}
+
+
+/* Concert Description */
+
+.concert-description {
+    max-width: 850px;
+    margin: 30px auto;
+
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   CONCERT INFORMATION GRID
+   ========================================= */
+
+.concert-info-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+    margin: 35px 0;
+}
+
+.concert-info-card {
+    background-color: #1c122b;
+
+    border: 1px solid #ff2daa;
+    border-radius: 8px;
+
+    padding: 20px;
+}
+
+.concert-info-card h3 {
+    color: #ff2daa;
+    font-size: 17px;
+    margin-top: 0;
+}
+
+.concert-info-card p {
+    font-size: 19px;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+
+/* =========================================
+   CONCERT COUNTDOWN
+   ========================================= */
+
+.concert-countdown {
+    margin: 45px 0;
+    padding: 25px 0;
+
+    border-top: 2px solid #ff2daa;
+    border-bottom: 2px solid #ff2daa;
+}
+
+.countdown-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 20px;
+
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.countdown-box {
+    background-color: #090611;
+
+    border: 2px solid #ff2daa;
+    border-radius: 8px;
+
+    padding: 25px 10px;
+
+    box-shadow: 0 0 12px #502052;
+}
+
+.countdown-box span {
+    display: block;
+
+    color: #00e5ff;
+
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+
+    text-shadow: 0 0 10px #00e5ff;
+}
+
+.countdown-box p {
+    color: #f4efff;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    letter-spacing: 2px;
+
+    margin: 10px 0 0;
+}
+
+#countdown-message {
+    color: #00e5ff;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   CONCERT TICKET GRID
+   ========================================= */
+
+.concert-tickets {
+    margin: 45px 0;
+}
+
+.ticket-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+
+/* Individual Ticket Cards */
+
+.ticket-card {
+    display: flex;
+    flex-direction: column;
+
+    background-color: #1c122b;
+
+    border: 2px solid #ff2daa;
+    border-radius: 8px;
+
+    padding: 25px;
+
+    transition: 0.3s;
+}
+
+.ticket-card:hover {
+    border-color: #00e5ff;
+    box-shadow: 0 0 20px #00e5ff;
+}
+
+.ticket-card h4 {
+    font-family: "Orbitron", Arial, sans-serif;
+    color: #ff2daa;
+
+    font-size: 20px;
+    margin: 0 0 15px;
+}
+
+
+/* Ticket Prices */
+
+.ticket-card .ticket-price {
+    color: #00e5ff;
+
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+
+    margin: 15px 0;
+}
+
+
+/* Ticket Benefits */
+
+.ticket-card ul {
+    text-align: left;
+
+    padding-left: 20px;
+    margin-bottom: 30px;
+}
+
+.ticket-card li {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.ticket-card li::marker {
+    color: #00e5ff;
+}
+
+
+/* VIP Ticket Styling */
+
+.vip-ticket {
+    border-color: #ffd700;
+    box-shadow: 0 0 12px #665500;
+}
+
+.vip-ticket h4 {
+    color: #ffd700;
+}
+
+
+/* =========================================
+   TICKET SELECTION BUTTONS
+   ========================================= */
+
+.ticket-button,
+.reserve-ticket-button {
+    display: block;
+
+    background-color: #ff2daa;
+    color: #090611;
+
+    border: 2px solid #ff2daa;
+    border-radius: 5px;
+
+    padding: 14px 20px;
+
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    text-decoration: none;
+    text-align: center;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.ticket-button {
+    margin-top: auto;
+}
+
+.ticket-button:hover,
+.reserve-ticket-button:hover {
+    background-color: #00e5ff;
+    border-color: #00e5ff;
+    color: #090611;
+
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+.ticket-button:active,
+.reserve-ticket-button:active {
+    background-color: white;
+    border-color: white;
+    color: #090611;
+
+    transform: scale(0.97);
+}
+
+.ticket-button:focus,
+.reserve-ticket-button:focus {
+    outline: 2px solid #00e5ff;
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   TICKET RESERVATION FORM
+   ========================================= */
+
+.ticket-order {
+    max-width: 900px;
+
+    margin: 45px auto 0;
+    padding: 30px;
+
+    background-color: #090611;
+
+    border: 2px solid #ff2daa;
+    border-radius: 10px;
+
+    text-align: left;
+    scroll-margin-top: 30px;
+}
+
+.ticket-order h3 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.ticket-order label {
+    display: block;
+
+    font-size: 20px;
+    font-weight: 600;
+
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+/* Ticket Dropdown */
+
+.ticket-order select {
+    display: block;
+    width: 100%;
+
+    background-color: #120b20;
+    color: #f4efff;
+
+    border: 1px solid #00e5ff;
+    border-radius: 25px;
+
+    padding: 15px;
+
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.ticket-order select:hover {
+    border-color: #ff2daa;
+}
+
+.ticket-order select:focus {
+    outline: 2px solid #00e5ff;
+    outline-offset: 3px;
+}
+
+
+/* Quantity Controls */
+
+.ticket-quantity-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.ticket-quantity-controls button {
+    width: 50px;
+    height: 50px;
+
+    background-color: #120b20;
+    color: #f4efff;
+
+    border: 1px solid #ff2daa;
+    border-radius: 50%;
+
+    font-size: 25px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.ticket-quantity-controls button:hover {
+    background-color: #ff2daa;
+    color: #090611;
+}
+
+.ticket-quantity-controls button:active {
+    transform: scale(0.95);
+}
+
+.ticket-quantity-controls button:focus {
+    outline: 2px solid #00e5ff;
+    outline-offset: 4px;
+}
+
+.ticket-quantity-controls button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+
+    background-color: #120b20;
+    color: #f4efff;
+    transform: none;
+}
+
+#ticket-quantity {
+    width: 80px;
+
+    background-color: transparent;
+    color: #f4efff;
+
+    border: none;
+
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+
+    text-align: center;
+}
+
+
+/* Total Ticket Price */
+
+.ticket-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 15px;
+
+    border-top: 2px solid #ff2daa;
+
+    padding-top: 25px;
+    margin: 25px 0;
+
+    font-size: 22px;
+    font-weight: 600;
+}
+
+#ticket-total-price {
+    color: #00e5ff;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+
+/* Reserve Tickets Button */
+
+.reserve-ticket-button {
+    width: 100%;
+    font-size: 17px;
+    padding: 18px;
+}
+
+.reserve-ticket-button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    background-color: #1c122b;
+    color: #f4efff;
+    box-shadow: none;
+    transform: none;
+}
+
+
+/* Ticket Confirmation Message */
+
+#ticket-message {
+    color: #00e5ff;
+
+    font-size: 20px;
+    font-weight: 700;
+
+    text-align: center;
+}
+
+.concert-notice {
+    color: #c4b4d6;
+
+    font-size: 16px;
+    text-align: center;
+}
+
+
+/* =========================================
+   RESPONSIVE CONCERT SECTION
+   ========================================= */
+
+@media screen and (max-width: 800px) {
+
+    .concert-section {
+        padding: 20px;
+    }
+
+    .concert-section h2 {
+        font-size: 32px;
+    }
+
+    .concert-info-grid,
+    .ticket-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .countdown-grid {
+        gap: 12px;
+    }
+
+    .countdown-box span {
+        font-size: 28px;
+    }
+
+}
+
+
+/* Mobile Phones */
+
+@media screen and (max-width: 500px) {
+
+    .concert-section {
+        padding: 15px;
+    }
+
+    .concert-section h2 {
+        font-size: 25px;
+    }
+
+    .concert-section h3 {
+        font-size: 18px;
+    }
+
+    .countdown-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .countdown-box {
+        padding: 20px 10px;
+    }
+
+    .countdown-box span {
+        font-size: 30px;
+    }
+
+    .ticket-order {
+        padding: 15px;
+    }
+
+    .ticket-total {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .reserve-ticket-button {
+        font-size: 14px;
+    }
+
+}
+
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ticket-card,
+    .ticket-button,
+    .reserve-ticket-button,
+    .ticket-quantity-controls button {
+        transition: none;
+    }
+
+    .ticket-button:active,
+    .reserve-ticket-button:active,
+    .ticket-quantity-controls button:active {
+        transform: none;
+    }
+
+}
+
+/* =========================================
+   11. MERCH PAGE - INTRODUCTION
+   ========================================= */
+
+.merch-introduction {
+    text-align: center;
+    padding: 20px;
+}
+
+.merch-introduction h1 {
+    margin-bottom: 20px;
+}
+
+.merch-introduction p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 18px;
+}
+
+
+/* =========================================
+   12. MERCH PAGE - FEATURED MERCHANDISE
+   ========================================= */
+
+.featured-merch {
+    text-align: center;
+}
+
+.featured-merch img {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    margin: 25px auto;
+    border: 3px solid #ff2daa;
+    box-shadow: 0 0 20px #ff2daa;
+}
+
+
+/* =========================================
+   13. MERCH PAGE - CATEGORY NAVIGATION
+   ========================================= */
+
+.merch-categories {
+    margin: 50px 0;
+}
+
+/* Category Grid */
+
+.category-navigation {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Individual Category Boxes */
+
+.category-navigation a {
+    display: block;
+    grid-column: span 2;
+
+    aspect-ratio: 1 / 1;
+
+    background-color: #1c122b;
+    border: 2px solid #ff2daa;
+    border-radius: 8px;
+
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* Category Images */
+
+.category-navigation img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: 0.3s;
+}
+
+/* Center the Black Box Category */
+
+.category-navigation a:nth-child(5) {
+    grid-column: 3 / span 2;
+}
+
+/* Center the Posters Category */
+
+.category-navigation a:nth-child(6) {
+    grid-column: 5 / span 2;
+}
+
+/* Hover Effects */
+
+.category-navigation a:hover {
+    border-color: #00e5ff;
+    box-shadow: 0 0 20px #00e5ff;
+}
+
+.category-navigation a:hover img {
+    transform: scale(1.05);
+}
+
+/* Active State */
+
+.category-navigation a:active {
+    transform: scale(0.97);
+}
+
+/* Keyboard Focus */
+
+.category-navigation a:focus {
+    outline: 2px solid #00e5ff;
+    outline-offset: 4px;
+}
+
+/* =========================================
+   14. MERCH PAGE - PRODUCT GRID
+   ========================================= */
+
+.merch-products {
+    padding: 20px 0;
+}
+
+/* Six Grid Columns, Two Per Product Card */
+/* Three Equally Sized Products Per Row */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.product-grid > .product-card {
+    grid-column: span 2;
+    min-width: 0;
+}
+
+/* Individual Merchandise Product Cards */
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #1c122b;
+    border: 2px solid #ff2daa;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+    overflow-wrap: break-word;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    border-color: #00e5ff;
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+/* Product Images */
+
+.product-card img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: 280px;
+    object-fit: contain;
+    background-color: #120b20;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+/* Product Titles */
+
+.product-card h3,
+.product-card h4 {
+    font-family: "Orbitron", Arial, sans-serif;
+    color: #ff2daa;
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Product Descriptions */
+
+.product-card p {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* Available Clothing Sizes */
+
+.product-card .product-sizes {
+    background-color: #120b20;
+    color: #00e5ff;
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    border: 1px solid #00e5ff;
+    border-radius: 4px;
+    padding: 6px 15px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+/* Product Prices */
+
+.product-card p:last-of-type {
+    color: #00e5ff;
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: auto;
+    margin-bottom: 20px;
+    padding-top: 15px;
+}
+
+/* Order This Item Links */
+
+.product-card a {
+    display: block;
+    margin-top: 0;
+    background-color: #ff2daa;
+    color: #090611;
+    border: 2px solid #ff2daa;
+    border-radius: 5px;
+    padding: 12px 20px;
+    max-width: 100%;
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-card a:hover {
+    color: #090611;
+    background-color: #00e5ff;
+    border-color: #00e5ff;
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+.product-card a:active {
+    color: #090611;
+    background-color: white;
+    border-color: white;
+    transform: scale(0.97);
+}
+
+
+/* =========================================
+   MERCHANDISE CATEGORY SECTIONS
+   ========================================= */
+
+.product-category {
+    margin-top: 50px;
+    margin-bottom: 70px;
+    padding-top: 20px;
+    border-top: 2px solid #ff2daa;
+    scroll-margin-top: 30px;
+}
+
+.category-title {
+    font-family: "Orbitron", Arial, sans-serif;
+    color: #00e5ff;
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: 15px;
+    margin-bottom: 35px;
+    text-shadow: 0 0 12px #00e5ff;
+}
+
+
+/* =========================================
+   CENTER INCOMPLETE MERCHANDISE ROWS
+   DESKTOP ONLY
+   ========================================= */
+
+@media screen and (width > 800px) {
+
+    /* Center One Remaining Product */
+
+    .product-grid > .product-card:last-child:nth-child(3n + 1) {
+        grid-column: 3 / span 2;
+    }
+
+    /* Center Two Remaining Products */
+
+    .product-grid > .product-card:nth-last-child(2):nth-child(3n + 1) {
+        grid-column: 2 / span 2;
+    }
+
+}
+
+
+/* =========================================
+   15. MERCH PAGE - SHOP BY ALBUM
+   ========================================= */
+
+.shop-by-album {
+    background-color: #120b20;
+    border: 2px solid #ff2daa;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 0 15px #502052;
+}
+
+.shop-by-album h2 {
+    margin-top: 0;
+}
+
+.shop-by-album img {
+    display: block;
+    width: 300px;
+    margin: 25px auto;
+    border: 2px solid #00e5ff;
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+.shop-by-album h3 {
+    font-size: 25px;
+}
+
+.shop-by-album a {
+    display: inline-block;
+    background-color: #ff2daa;
+    color: #090611;
+    border: 2px solid #ff2daa;
+    border-radius: 5px;
+    padding: 12px 25px;
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.shop-by-album a:hover {
+    color: #090611;
+    background-color: #00e5ff;
+    border-color: #00e5ff;
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+.shop-by-album a:active {
+    color: #090611;
+    background-color: white;
+    border-color: white;
+    transform: scale(0.97);
+}
+
+
+/* =========================================
+   16. MERCH PAGE - NEW ORDER FORM
+   ========================================= */
+
+.merch-order {
+    width: 100%;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 30px;
+
+    background-color: #120b20;
+    border: 2px solid #ff2daa;
+    border-radius: 16px;
+
+    box-shadow: 0 0 20px #502052;
+}
+
+
+/* Order Form Heading */
+
+.merch-order h2 {
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #00e5ff;
+    text-align: center;
+
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+
+/* Single Column Form Layout */
+
+.merch-order form {
+    display: block;
+}
+
+
+/* Form Labels */
+
+.merch-order label,
+.merch-order legend {
+    display: block;
+
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: #f4efff;
+
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   PRODUCT DROPDOWN
+   ========================================= */
+
+.merch-order select {
+    display: block;
+    width: 100%;
+
+    background-color: #090611;
+    color: #f4efff;
+
+    border: 1px solid #62516e;
+    border-radius: 30px;
+
+    padding: 15px 20px;
+
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.merch-order select:hover {
+    border-color: #ff2daa;
+}
+
+.merch-order select:focus {
+    outline: 2px solid #00e5ff;
+    outline-offset: 3px;
+}
+
+
+/* Dropdown Categories */
+
+.merch-order optgroup {
+    background-color: #120b20;
+    color: #ff2daa;
+    font-weight: 700;
+}
+
+.merch-order option {
+    background-color: #090611;
+    color: #f4efff;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   CLOTHING SIZE SELECTION BUTTONS
+   ========================================= */
+
+.merch-order .size-fieldset {
+    border: none;
+    padding: 0;
+    margin: 20px 0 0;
+    min-width: 0;
+}
+
+.merch-order .size-fieldset legend {
+    padding: 0;
+    margin-top: 0;
+}
+
+.size-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* Individual Size Options */
+
+.merch-order .size-option {
+    position: relative;
+    display: inline-flex;
+    margin: 0;
+    cursor: pointer;
+}
+
+
+/* Visually Hide Radio Inputs */
+
+.size-option input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+
+/* Size Button Appearance */
+
+.size-option span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 60px;
+    min-height: 60px;
+
+    padding: 12px 15px;
+
+    background-color: #090611;
+    color: #f4efff;
+
+    border: 1px solid #ff2daa;
+    border-radius: 8px;
+
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+
+/* Size Button Hover */
+
+.size-option:hover span {
+    border-color: #00e5ff;
+    box-shadow: 0 0 10px #00e5ff;
+}
+
+
+/* Selected Size Button */
+
+.size-option input:checked + span {
+    background-color: #ff2daa;
+    border-color: #ff2daa;
+    color: #090611;
+}
+
+
+/* Keyboard Focus */
+
+.size-option input:focus + span {
+    outline: 2px solid #00e5ff;
+    outline-offset: 4px;
+}
+
+
+/* Size Button Active State */
+
+.size-option:active span {
+    transform: scale(0.95);
+}
+
+
+/* =========================================
+   QUANTITY CONTROLS
+   ========================================= */
+
+.quantity-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+
+/* Plus and Minus Buttons */
+
+.merch-order .quantity-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 52px;
+    height: 52px;
+
+    padding: 0;
+
+    background-color: #090611;
+    color: #f4efff;
+
+    border: 1px solid #62516e;
+    border-radius: 50%;
+
+    font-family: Arial, sans-serif;
+    font-size: 26px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.merch-order .quantity-button:hover {
+    background-color: #ff2daa;
+    color: #090611;
+    border-color: #ff2daa;
+
+    box-shadow: 0 0 12px #ff2daa;
+}
+
+.merch-order .quantity-button:active {
+    transform: scale(0.90);
+}
+
+.merch-order .quantity-button:focus {
+    outline: 2px solid #00e5ff;
+    outline-offset: 4px;
+}
+
+
+/* Disabled Quantity Buttons */
+
+.merch-order .quantity-button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+    background-color: #090611;
+    color: #f4efff;
+    border-color: #62516e;
+    box-shadow: none;
+    transform: none;
+}
+
+
+/* Quantity Number */
+
+.merch-order #quantity {
+    width: 80px;
+
+    background-color: transparent;
+    border: none;
+    color: #f4efff;
+
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+
+    text-align: center;
+    padding: 10px;
+}
+
+
+/* =========================================
+   ORDER SUMMARY
+   ========================================= */
+
+.order-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+
+    border-top: 2px solid #ff2daa;
+
+    padding-top: 25px;
+    padding-bottom: 25px;
+
+    margin-top: 20px;
+}
+
+
+/* Selected Product Information */
+
+.order-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.order-details h3 {
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+
+    color: #f4efff;
+
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.order-details p {
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 19px;
+
+    color: #c4b4d6;
+    margin: 0;
+}
+
+
+/* Total Price */
+
+.order-total {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    flex-shrink: 0;
+}
+
+#total-price {
+    font-family: "Rajdhani", Arial, sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    color: #00e5ff;
+}
+
+.order-total .currency {
+    color: #c4b4d6;
+    font-size: 15px;
+}
+
+
+/* =========================================
+   SUBMIT MOCK ORDER BUTTON
+   ========================================= */
+
+.merch-order .submit-order {
+    display: block;
+    width: 100%;
+
+    background-color: #ff2daa;
+    color: #090611;
+
+    border: 2px solid #ff2daa;
+    border-radius: 6px;
+
+    padding: 16px 20px;
+    margin-top: 10px;
+
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.merch-order .submit-order:hover {
+    background-color: #00e5ff;
+    border-color: #00e5ff;
+
+    box-shadow: 0 0 20px #00e5ff;
+}
+
+.merch-order .submit-order:active {
+    background-color: white;
+    border-color: white;
+
+    transform: scale(0.98);
+}
+
+.merch-order .submit-order:focus {
+    outline: 2px solid #00e5ff;
+    outline-offset: 4px;
+}
+
+
+/* Order Confirmation Message */
+
+#order-message {
+    color: #00e5ff;
+
+    font-size: 20px;
+    font-weight: 700;
+
+    text-align: center;
+    margin-bottom: 0;
+}
+
+
+/* Demonstration Store Notice */
+
+.merch-order .form-notice {
+    font-size: 16px;
+    color: #c4b4d6;
+
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   17. FOOTER - ALL THREE PAGES
+   ========================================= */
+
+.site-footer {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    gap: 25px;
+    background-color: #120b20;
+    border-top: 3px solid #ff2daa;
+    padding: 30px;
+    box-shadow: 0 -3px 15px #502052;
+}
+
+/* Copyright */
+
+.site-footer p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Privacy Policy and Contact Links */
+
+.footer-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-navigation a {
+    color: #00e5ff;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Social Media Links */
+
+.social-links {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.social-links a {
+    color: #ff2daa;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Footer Hover States */
+
+.site-footer a:hover {
+    color: white;
+    text-decoration: underline;
+    text-shadow: 0 0 10px #ff2daa;
+}
+
+.site-footer a:active {
+    color: #00e5ff;
+}
+
+
+/* =========================================
+   18. RESPONSIVE DESIGN - TABLETS
+   ========================================= */
+
+@media screen and (max-width: 800px) {
+
+    main {
+        padding: 25px 20px;
+    }
+
+    h1,
+    .home-hero h1,
+    .album-hero h1 {
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .site-header {
+        padding: 15px;
+    }
+
+    .main-navigation {
+        gap: 15px;
+    }
+
+    .main-navigation a {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    .logo-link img {
+        width: 100px;
+    }
+
+    /* Home and Album Information */
+
+    .information-grid,
+    .album-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Two Products Per Row on Tablets */
+
+    .product-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    /* Center the Last Product if Alone */
+
+    .product-grid > .product-card:last-child:nth-child(odd) {
+        grid-column: 2 / span 2;
+    }
+
+    .category-title {
+        font-size: 26px;
+    }
+
+    /* Merchandise Category Navigation */
+
+    .category-navigation {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .category-navigation a,
+    .category-navigation a:nth-child(5),
+    .category-navigation a:nth-child(6) {
+        grid-column: span 1;
+    }
+
+    /* Footer */
+
+    .site-footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+}
+
+
+/* =========================================
+   19. RESPONSIVE DESIGN - MOBILE PHONES
+   ========================================= */
+
+@media screen and (max-width: 500px) {
+
+    main {
+        padding: 15px;
+    }
+
+    section {
+        margin-bottom: 35px;
+    }
+
+    h1,
+    .home-hero h1,
+    .album-hero h1 {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    h2,
+    .home-hero h2,
+    .album-hero h2 {
+        font-size: 21px;
+    }
+
+    h3 {
+        font-size: 19px;
+    }
+
+    /* Mobile Header */
+
+    .main-navigation {
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    .main-navigation a {
+        font-size: 11px;
+        padding: 8px 5px;
+        letter-spacing: 0;
+    }
+
+    .logo-link img {
+        width: 65px;
+    }
+
+    /* Album Artwork */
+
+    .home-hero,
+    .album-hero,
+    .album-artwork {
+        padding: 15px 0;
+    }
+
+    /* Streaming Platform Logos */
+
+    .home-hero > .streaming-link,
+    .album-listening a {
+        margin: 5px;
+        padding: 6px;
+    }
+
+    .home-hero > .streaming-link img,
+    .album-listening a img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .album-listening {
+        padding: 20px 10px;
+    }
+
+    /* One Product Per Row on Mobile */
+
+    .product-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .product-grid > .product-card,
+    .product-grid > .product-card:last-child:nth-child(odd) {
+        grid-column: 1;
+    }
+
+    /* Merchandise Category Headings */
+
+    .category-title {
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+
+    /* Product Titles */
+
+    .product-card h3,
+    .product-card h4 {
+        font-size: 19px;
+    }
+
+    /* Category Navigation */
+
+    .category-navigation {
+        gap: 10px;
+    }
+
+    /* Product Images */
+
+    .product-card img {
+        height: 250px;
+    }
+
+    /* Card Spacing */
+
+    .info-card,
+    .album-info-card,
+    .product-card {
+        padding: 15px;
+    }
+
+    /* Order Form */
+
+    .merch-order,
+    .shop-by-album {
+        padding: 15px;
+    }
+
+    /* Footer */
+
+    .site-footer {
+        padding: 20px 15px;
+    }
+
+}
+
+/* =========================================
+   ORDER FORM - MOBILE RESPONSIVE DESIGN
+   ========================================= */
+
+@media screen and (max-width: 500px) {
+
+    .merch-order {
+        padding: 15px;
+    }
+
+    .merch-order h2 {
+        font-size: 22px;
+    }
+
+    .size-options {
+        gap: 8px;
+    }
+
+    .size-option span {
+        min-width: 42px;
+        min-height: 45px;
+        font-size: 18px;
+        padding: 8px 10px;
+    }
+
+    .order-summary {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .order-total {
+        align-items: flex-start;
+    }
+
+    .order-details h3 {
+        font-size: 17px;
+    }
+
+    #total-price {
+        font-size: 30px;
+    }
+
+    .merch-order .submit-order {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+}
+
+/* =========================================
+   20. ACCESSIBILITY AND FINAL DETAILS
+   ========================================= */
+
+/* The link becomes visible when reached using the keyboard. */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 15px;
+    z-index: 10;
+    background-color: #00e5ff;
+    color: #090611;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: 700;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+.main-navigation a[aria-current="page"]:not(.logo-link) {
+    border-color: #00e5ff;
+}
+
+.main-navigation .logo-link[aria-current="page"] img {
+    filter: drop-shadow(0 0 6px #00e5ff);
+}
+
+.platform-notice {
+    max-width: 700px;
+    margin: 15px auto 0;
+    font-size: 16px;
+    color: #f4efff;
+}
+
+.footer-notes {
+    grid-column: 1 / -1;
+    border-top: 1px solid #493451;
+    padding-top: 15px;
+}
+
+.footer-notes p {
+    max-width: 1000px;
+    margin: 6px auto;
+    color: #c4b4d6;
+    text-align: center;
+}
+
+.footer-notes p:target {
+    color: #f4efff;
+    outline: 2px solid #00e5ff;
+    outline-offset: 4px;
+}
+
+.merch-order .submit-order:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
+
+/* Keep the quantity controls evenly spaced on small screens. */
+.quantity-controls .quantity-button {
+    flex-shrink: 0;
+}
+
+@media screen and (max-width: 500px) {
+    .quantity-controls {
+        gap: 10px;
+    }
+
+    .home-page,
+    .album-page,
+    .merch-page {
+        background-attachment: scroll;
+    }
+}
+
+/* Respect the visitor's reduced-motion preference. */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    a:hover, a:active,
+    a:hover img, a:active img,
+    button:hover, button:active,
+    .size-option:active span {
+        transform: none !important;
+    }
+}
+
+
+/* =========================================
+   SHOPPING CART AND DELIVERY CHECKOUT
+   ========================================= */
+.checkout-panel {
+    min-width: 0;
+    margin: 30px 0;
+    padding: 24px;
+    background-color: #1c122b;
+    border: 1px solid #ff2daa;
+    border-radius: 10px;
+}
+.checkout-panel h3 {
+    color: #00e5ff;
+    margin: 0 0 18px;
+}
+.merch-order .delivery-panel legend {
+    font-family: "Orbitron", Arial, sans-serif;
+    color: #00e5ff;
+    font-size: 20px;
+    padding: 0 10px;
+    margin: 0;
+}
+.checkout-message {
+    min-height: 24px;
+    margin: 8px 0;
+    color: #00e5ff;
+    font-weight: 600;
+}
+.checkout-help {
+    font-size: 16px;
+    color: #c4b4d6;
+    margin: 10px 0;
+}
+.cart-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.cart-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto auto;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid #493451;
+}
+.cart-row strong { overflow-wrap: break-word; }
+.cart-row p { margin: 4px 0 0; color: #c4b4d6; font-size: 16px; }
+.cart-controls { display: flex; align-items: center; justify-content: center; gap: 10px; }
+.cart-controls span { min-width: 24px; text-align: center; font-weight: 700; }
+.cart-controls button, .cart-remove {
+    background-color: #090611;
+    color: #f4efff;
+    border: 1px solid #ff2daa;
+    border-radius: 5px;
+    padding: 7px 12px;
+    font: 600 17px "Rajdhani", Arial, sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.cart-controls button { min-width: 36px; min-height: 36px; }
+.cart-controls button:hover, .cart-remove:hover { background-color: #ff2daa; color: #090611; }
+.cart-controls button:active, .cart-remove:active { background-color: #00e5ff; color: #090611; }
+.cart-controls button:disabled { opacity: 0.4; cursor: not-allowed; background-color: #090611; color: #f4efff; }
+.cart-line-price { color: #00e5ff; white-space: nowrap; }
+.cart-subtotal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid #ff2daa;
+    padding-top: 18px;
+    margin-top: 20px;
+    font-size: 21px;
+}
+#cart-total, #checkout-total { color: #00e5ff; white-space: nowrap; }
+.delivery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px 20px;
+}
+.delivery-wide { grid-column: 1 / -1; }
+.merch-order .delivery-grid label { margin: 0 0 6px; font-size: 18px; }
+.merch-order .delivery-grid input,
+.merch-order .delivery-grid textarea {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    background-color: #090611;
+    color: #f4efff;
+    border: 1px solid #62516e;
+    border-radius: 6px;
+    padding: 12px;
+    font: 600 18px "Rajdhani", Arial, sans-serif;
+}
+.merch-order .delivery-grid textarea { resize: vertical; }
+.merch-order .delivery-grid input:hover,
+.merch-order .delivery-grid textarea:hover { border-color: #ff2daa; }
+.merch-order .delivery-grid input:focus,
+.merch-order .delivery-grid textarea:focus { outline: 2px solid #00e5ff; outline-offset: 2px; }
+.checkout-total { margin-bottom: 20px; }
+@media screen and (max-width: 800px) {
+    .cart-row { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+    .cart-row > div:first-child { grid-column: 1 / -1; }
+    .cart-remove { grid-column: 1 / -1; justify-self: start; }
+}
+@media screen and (max-width: 500px) {
+    .checkout-panel { padding: 15px; }
+    .delivery-grid { grid-template-columns: minmax(0, 1fr); }
+    .cart-subtotal { flex-wrap: wrap; font-size: 18px; }
+    .cart-row { font-size: 16px; }
+    .merch-order .delivery-panel legend { font-size: 16px; }
+}
+
+/* END OF STYLESHEET */

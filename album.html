@@ -1,0 +1,719 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eclipse | Night Driver Album</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="album-page">
+
+<!-- HEADER -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header">
+
+    <nav class="main-navigation" aria-label="Main navigation">
+
+        <a href="album.html" class="nav-button album-link"
+           aria-current="page">
+            Album
+        </a>
+
+        <!-- CENTER LOGO AND HOME BUTTON -->
+
+        <div class="navigation-center">
+
+            <a href="index.html" class="logo-link">
+                <img src="images/eclipse-logo.png"
+                     alt="Eclipse — Home" width="130">
+            </a>
+
+            <a href="index.html" class="nav-button home-link">
+                Home
+            </a>
+
+        </div>
+
+        <a href="merch.html" class="nav-button merch-link">
+            Merchandise
+        </a>
+
+    </nav>
+
+</header>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content" tabindex="-1">
+        <!-- ALBUM INTRODUCTION -->
+        <section class="album-hero">
+            <h1>Night Driver</h1>
+            <h2>The New Album by Eclipse</h2>
+            <img src="images/night-driver-promotion-poster.jpg" alt="Night Driver album promotional artwork" width="350">
+            <p>Immerse yourself in the futuristic sounds of synthwave and electronic music with Night Driver. Feel the energy of the highway.</p>
+        </section>
+
+        <!-- ADDITIONAL ALBUM ART -->
+        <section class="album-artwork">
+            <h2>Explore the World of Night Driver</h2>
+            <img src="images/night-driver-poster-v2.png" alt="Additional Night Driver artwork" width="350" loading="lazy">
+        </section>
+
+        <!-- ALBUM INFORMATION -->
+        <section class="album-information">
+            <h2>Discover Night Driver</h2>
+            <div class="album-info-grid">
+                <article class="album-info-card">
+                    <h3>About the Album</h3>
+                    <p>Night Driver is a synthwave album created by Eclipse, combining retro-inspired electronic music with upbeat energy.</p>
+                    <p>The album creates an electric atmosphere that is both calming and energetic, whether you are on the road or working.</p>
+                </article>
+
+                <article class="album-info-card">
+                    <h3>Inspiration and Theme</h3>
+                    <p>Julian Vance created Night Driver to capture the energy of electronic music, inspired by games like Hotline Miami and artists such as Kavinsky and Daft Punk.</p>
+                    <p>The album explores nostalgia, movement, adrenaline and satisfying, head-bopping beats.</p>
+                    <p>Its music features atmospheric synthesizers, electronic drums and electric guitars.</p>
+                </article>
+
+                <article class="album-info-card">
+                    <h3>Night Driver Tracklist</h3>
+                    <ol>
+                        <li>Let Loose</li>
+                        <li>Behemoth</li>
+                        <li>347 Runway</li>
+                        <li>Velocity</li>
+                        <li>City Lights</li>
+                        <li>Midnight Horizon</li>
+                        <li>Red Taillights</li>
+                        <li>Night Driver</li>
+                        <li>After Hour</li>
+                        <li>Miami Paradise</li>
+                    </ol>
+                </article>
+            </div>
+        </section>
+
+        <!-- =====================================
+     NIGHT DRIVER LIVE CONCERT
+===================================== -->
+
+<section class="concert-section" id="concert">
+
+    <h2>Night Driver Live</h2>
+
+    <h3 class="concert-subtitle">
+        The Neon Highway Tour
+    </h3>
+
+
+    <!-- CONCERT BANNER -->
+
+    <img class="concert-banner"
+         src="images/night-driver-concert.png"
+         alt="Promotional banner for Eclipse's Night Driver Live concert">
+
+
+    <!-- CONCERT INTRODUCTION -->
+
+    <p class="concert-description">
+        Experience Eclipse live as they bring Night Driver
+        to the stage. Immerse yourself in a night of
+        synthwave, electronic music, futuristic visuals,
+        neon lighting and unforgettable performances.
+    </p>
+
+
+    <!-- CONCERT INFORMATION -->
+
+    <div class="concert-info-grid">
+
+        <article class="concert-info-card">
+
+            <h3>Concert Date</h3>
+
+            <p>
+                <time datetime="2027-06-19T20:00:00-04:00"
+                      id="concert-date">
+                    Saturday, June 19, 2027
+                </time>
+            </p>
+
+        </article>
+
+
+        <article class="concert-info-card">
+
+            <h3>Location</h3>
+
+            <p>Neon Arena</p>
+
+            <p>Toronto, Ontario, Canada</p>
+
+        </article>
+
+
+        <article class="concert-info-card">
+
+            <h3>Concert Time</h3>
+
+            <p>Doors Open: 6:30 PM</p>
+
+            <p>Show Begins: 8:00 PM EDT</p>
+
+        </article>
+
+    </div>
+
+
+    <!-- CONCERT COUNTDOWN -->
+
+    <section class="concert-countdown">
+
+        <h3>Countdown to the Concert</h3>
+
+        <div class="countdown-grid">
+
+            <div class="countdown-box">
+
+                <span id="countdown-days">00</span>
+
+                <p>Days</p>
+
+            </div>
+
+
+            <div class="countdown-box">
+
+                <span id="countdown-hours">00</span>
+
+                <p>Hours</p>
+
+            </div>
+
+
+            <div class="countdown-box">
+
+                <span id="countdown-minutes">00</span>
+
+                <p>Minutes</p>
+
+            </div>
+
+
+            <div class="countdown-box">
+
+                <span id="countdown-seconds">00</span>
+
+                <p>Seconds</p>
+
+            </div>
+
+        </div>
+
+        <p id="countdown-message"></p>
+
+    </section>
+
+
+    <!-- CONCERT TICKET INFORMATION -->
+
+    <section class="concert-tickets">
+
+        <h3>Concert Tickets</h3>
+
+        <div class="ticket-grid">
+
+            <!-- GENERAL ADMISSION -->
+
+            <article class="ticket-card">
+
+                <h4>General Admission</h4>
+
+                <p class="ticket-price">$45.00 CAD</p>
+
+                <ul>
+                    <li>Standard concert admission</li>
+                    <li>Access to live performances</li>
+                    <li>General viewing area</li>
+                </ul>
+
+                <a href="#ticket-order"
+                   class="ticket-button"
+                   data-ticket="general">
+                    Select Ticket
+                </a>
+
+            </article>
+
+
+            <!-- PREMIUM ADMISSION -->
+
+            <article class="ticket-card">
+
+                <h4>Premium Admission</h4>
+
+                <p class="ticket-price">$85.00 CAD</p>
+
+                <ul>
+                    <li>Priority concert entry</li>
+                    <li>Premium viewing area</li>
+                    <li>Exclusive concert wristband</li>
+                </ul>
+
+                <a href="#ticket-order"
+                   class="ticket-button"
+                   data-ticket="premium">
+                    Select Ticket
+                </a>
+
+            </article>
+
+
+            <!-- VIP ADMISSION -->
+
+            <article class="ticket-card vip-ticket">
+
+                <h4>VIP Experience</h4>
+
+                <p class="ticket-price">$150.00 CAD</p>
+
+                <ul>
+                    <li>Priority concert entry</li>
+                    <li>Premium viewing area</li>
+                    <li>Meet and greet with Eclipse</li>
+                    <li>Exclusive Night Driver merchandise</li>
+                    <li>Signed concert poster</li>
+                </ul>
+
+                <a href="#ticket-order"
+                   class="ticket-button"
+                   data-ticket="vip">
+                    Select Ticket
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- TICKET RESERVATION FORM -->
+
+    <section class="ticket-order" id="ticket-order">
+
+        <h3>Reserve Your Tickets</h3>
+
+        <form id="concert-ticket-form">
+
+            <label for="ticket-type">
+                Select Ticket Type:
+            </label>
+
+            <select id="ticket-type"
+                    name="ticket-type"
+                    required>
+
+                <option value="" disabled>
+                    Select a ticket
+                </option>
+
+                <option value="general"
+                        data-price="45"
+                        selected>
+                    General Admission - $45.00 CAD
+                </option>
+
+                <option value="premium"
+                        data-price="85">
+                    Premium Admission - $85.00 CAD
+                </option>
+
+                <option value="vip"
+                        data-price="150">
+                    VIP Experience - $150.00 CAD
+                </option>
+
+            </select>
+
+
+            <!-- TICKET QUANTITY -->
+
+            <label for="ticket-quantity">
+                Number of Tickets:
+            </label>
+
+            <div class="ticket-quantity-controls">
+
+                <button type="button"
+                        id="ticket-decrease"
+                        aria-label="Decrease ticket quantity">
+                    &minus;
+                </button>
+
+                <input type="number"
+                       id="ticket-quantity"
+                       name="ticket-quantity"
+                       min="1"
+                       max="8"
+                       value="1"
+                       readonly>
+
+                <button type="button"
+                        id="ticket-increase"
+                        aria-label="Increase ticket quantity">
+                    +
+                </button>
+
+            </div>
+
+
+            <!-- TICKET TOTAL -->
+
+            <div class="ticket-total" aria-live="polite">
+
+                <span>Total Ticket Price:</span>
+
+                <strong id="ticket-total-price">
+                    $45.00 CAD
+                </strong>
+
+            </div>
+
+
+            <button type="submit"
+                    class="reserve-ticket-button">
+                Reserve Tickets
+            </button>
+
+            <p id="ticket-message" role="status"></p>
+
+            <p class="concert-notice">
+                This is a fictional concert for a demonstration
+                website. No actual reservations or purchases
+                will be processed.
+            </p>
+
+        </form>
+
+        <noscript>
+            JavaScript is required for the live countdown
+            and interactive ticket reservation form.
+        </noscript>
+
+    </section>
+
+</section>
+
+        <!-- LISTENING SECTION -->
+        <section class="album-listening">
+            <h2>Listen to Night Driver</h2>
+            <p>Explore your favourite streaming platforms.</p>
+            <a href="https://open.spotify.com/" class="streaming-link">
+                <img src="images/spotify.png" alt="Spotify" width="100">
+            </a>
+            <a href="https://www.deezer.com/en/" class="streaming-link">
+                <img src="images/deezer.png" alt="Deezer" width="100">
+            </a>
+            <a href="https://music.youtube.com/" class="streaming-link">
+                <img src="images/youtube.png" alt="YouTube Music" width="100">
+            </a>
+            <a href="https://music.apple.com/us/new" class="streaming-link">
+                <img src="images/apple-music.png" alt="Apple Music" width="100">
+            </a>
+            <p class="platform-notice">Demo links to streaming platforms; Night Driver is a fictional album.</p>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Eclipse. All Rights Reserved.</p>
+
+        <nav class="footer-navigation" aria-label="Footer navigation">
+            <a href="#privacy-policy">Privacy Policy</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="social-links">
+            <a href="https://www.instagram.com/?hl=en">Instagram</a>
+            <a href="https://www.youtube.com/">YouTube</a>
+            <a href="https://x.com/?lang=en">Twitter</a>
+        </div>
+
+        <!-- Fictional website information; no extra pages required -->
+        <div class="footer-notes">
+            <p id="privacy-policy"><strong>Privacy Policy:</strong> This student demonstration does not collect or process order or payment information. External platforms have their own privacy policies.</p>
+            <p id="contact"><strong>Contact:</strong> Eclipse is a fictional band created for a student project. No official contact or customer support is available.</p>
+            <p>Social media links lead to the platforms, not official Eclipse accounts.</p>
+        </div>
+    </footer>
+
+    <!-- =====================================
+     CONCERT JAVASCRIPT
+===================================== -->
+
+<script>
+
+    // =====================================
+    // CONCERT COUNTDOWN
+    // =====================================
+
+    const concertDate = new Date(
+        document.getElementById("concert-date").dateTime
+    ).getTime();
+
+    const daysDisplay =
+        document.getElementById("countdown-days");
+
+    const hoursDisplay =
+        document.getElementById("countdown-hours");
+
+    const minutesDisplay =
+        document.getElementById("countdown-minutes");
+
+    const secondsDisplay =
+        document.getElementById("countdown-seconds");
+
+    const countdownMessage =
+        document.getElementById("countdown-message");
+
+
+    function updateCountdown() {
+
+        const currentTime = new Date().getTime();
+
+        const timeRemaining = concertDate - currentTime;
+
+
+        // Stop displaying time after the concert begins
+
+        if (timeRemaining <= 0) {
+
+            daysDisplay.textContent = "00";
+            hoursDisplay.textContent = "00";
+            minutesDisplay.textContent = "00";
+            secondsDisplay.textContent = "00";
+
+            countdownMessage.textContent =
+                "The scheduled concert start time has arrived!";
+
+            document.querySelector(
+                ".reserve-ticket-button"
+            ).disabled = true;
+
+            return;
+
+        }
+
+
+        // Calculate remaining days
+
+        const days = Math.floor(
+            timeRemaining / (1000 * 60 * 60 * 24)
+        );
+
+
+        // Calculate remaining hours
+
+        const hours = Math.floor(
+            (timeRemaining / (1000 * 60 * 60)) % 24
+        );
+
+
+        // Calculate remaining minutes
+
+        const minutes = Math.floor(
+            (timeRemaining / (1000 * 60)) % 60
+        );
+
+
+        // Calculate remaining seconds
+
+        const seconds = Math.floor(
+            (timeRemaining / 1000) % 60
+        );
+
+
+        // Display the countdown
+
+        daysDisplay.textContent =
+            String(days).padStart(2, "0");
+
+        hoursDisplay.textContent =
+            String(hours).padStart(2, "0");
+
+        minutesDisplay.textContent =
+            String(minutes).padStart(2, "0");
+
+        secondsDisplay.textContent =
+            String(seconds).padStart(2, "0");
+
+    }
+
+
+    // Update the countdown every second
+
+    updateCountdown();
+
+    setInterval(updateCountdown, 1000);
+
+
+
+    // =====================================
+    // CONCERT TICKET SYSTEM
+    // =====================================
+
+    const ticketType =
+        document.getElementById("ticket-type");
+
+    const ticketQuantity =
+        document.getElementById("ticket-quantity");
+
+    const ticketDecrease =
+        document.getElementById("ticket-decrease");
+
+    const ticketIncrease =
+        document.getElementById("ticket-increase");
+
+    const ticketTotal =
+        document.getElementById("ticket-total-price");
+
+    const ticketForm =
+        document.getElementById("concert-ticket-form");
+
+    const ticketMessage =
+        document.getElementById("ticket-message");
+
+
+    let numberOfTickets = 1;
+
+
+    // Calculate the total ticket price
+
+    function updateTicketTotal() {
+
+        const selectedTicket =
+            ticketType.options[ticketType.selectedIndex];
+
+        const price = Number(selectedTicket.dataset.price);
+
+        const total = price * numberOfTickets;
+
+
+        ticketQuantity.value = numberOfTickets;
+
+        ticketTotal.textContent =
+            "$" + total.toFixed(2) + " CAD";
+
+
+        // Quantity limitations
+
+        ticketDecrease.disabled = numberOfTickets <= 1;
+
+        ticketIncrease.disabled = numberOfTickets >= 8;
+
+
+        ticketMessage.textContent = "";
+
+    }
+
+
+    // Increase ticket quantity
+
+    ticketIncrease.addEventListener("click", function() {
+
+        if (numberOfTickets < 8) {
+
+            numberOfTickets++;
+
+            updateTicketTotal();
+
+        }
+
+    });
+
+
+    // Decrease ticket quantity
+
+    ticketDecrease.addEventListener("click", function() {
+
+        if (numberOfTickets > 1) {
+
+            numberOfTickets--;
+
+            updateTicketTotal();
+
+        }
+
+    });
+
+
+    // Change selected ticket type
+
+    ticketType.addEventListener("change", function() {
+
+        updateTicketTotal();
+
+    });
+
+
+    // Automatically select a ticket from its card
+
+    const ticketButtons =
+        document.querySelectorAll(".ticket-button");
+
+    ticketButtons.forEach(function(button) {
+
+        button.addEventListener("click", function() {
+
+            ticketType.value = button.dataset.ticket;
+
+            numberOfTickets = 1;
+
+            updateTicketTotal();
+
+        });
+
+    });
+
+
+    // Submit a demonstration ticket reservation
+
+    ticketForm.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        if (Date.now() >= concertDate) {
+
+            ticketMessage.textContent =
+                "Ticket reservations are now closed.";
+
+            return;
+
+        }
+
+        const selectedTicket =
+            ticketType.options[ticketType.selectedIndex];
+
+        ticketMessage.textContent =
+            "Demo reservation confirmed! " +
+            numberOfTickets +
+            " ticket(s): " +
+            selectedTicket.textContent.trim() +
+            ". Total: " +
+            ticketTotal.textContent +
+            ". No payment was processed.";
+
+    });
+
+
+    // Initialize ticket system
+
+    updateTicketTotal();
+
+</script>
+
+</body>
+</html>
